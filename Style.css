@@ -1,0 +1,76 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'roboto',sans-serif;
+    line-height: 1.6;
+    background-color: #f9f9f9;
+    color: #333;
+}
+header{
+    background-color: #222;
+    color: #FFF;
+    padding: 16px 0;
+}
+header h1{
+    font-size: 40px;
+    text-align: center;
+}
+nav{
+    margin-top: 16px ;
+    text-align: center;
+}
+nav a{
+    margin: 0 20px;
+    text-decoration: none;
+    color: #FFF;
+}
+nav a:hover{
+    color: #ff6b6b;
+}
+#welcome{
+    background: url('image/MENU.webp') no-repeat center center/cover;
+    padding: 100px 0;
+    text-align: center;
+    color: #fff;
+}
+#welcome h2{
+    font-size: 50px;
+    margin-bottom: 16px;
+    color: #fff;
+}
+#welcome p{
+    font-size: 25px;
+    margin-bottom: 16px;
+    color: #fff;
+}
+#welcome .btn{
+    background-color: #ff6b6b;
+    color: #fff;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 10px;
+}
+#About{
+    text-align: center;
+}
+#About h2{
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+#About p{
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+.selected{
+    color: #ff6b6b;
+}
+footer{
+    text-align: center;
+    background-color:#222;
+    color: #fff;
+    margin-top: 16px;
+    padding: 16px 0;
+}
